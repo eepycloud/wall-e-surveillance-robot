@@ -176,4 +176,4 @@ Full test details are in the [report](docs/WALL-E_Report.pdf).
 
 ## License
 
-Released for educational purposes. Feel free to learn from and adapt it.
+MIT. See [LICENSE](LICENSE).
